@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Slither (Offline) — Play vs Bots</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <h1>Slither (Offline)</h1>
+    <div class="controls">
+      <label>Bot count: <input id="botCount" type="number" min="0" max="50" value="10"></label>
+      <label>Difficulty: <select id="difficulty"><option value="1">Easy</option><option value="2">Normal</option><option value="3">Hard</option></select></label>
+      <button id="startBtn">Start Game</button>
+      <button id="stopBtn" disabled>Stop</button>
+    </div>
+    <div id="hud">
+      <span id="score">Score: 0</span>
+      <span id="alive">Alive: 0</span>
+    </div>
+    <p class="hint">Controls: Arrow keys or WASD to steer. This is an offline single-player clone with bots.</p>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <script src="game.js"></script>
+</body>
+</html>
